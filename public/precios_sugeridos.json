@@ -1,5 +1,5 @@
 {
-  "generadoEn": "2026-11-24T12:16:44.466Z",
+  "generadoEn": "2026-12-01T18:58:51.903Z",
   "fuente": "Distribuidora El Granate",
   "items": [
     {
@@ -84,12 +84,12 @@
     },
     {
       "nombre": "Fecula de Mandioca",
-      "precio": 3.5,
+      "precio": 4,
       "unidad": "g",
       "producto": "Fécula de Mandioca por 1 Kg",
       "granateQty": 1000,
       "granateUnit": "g",
-      "granatePrecioTotal": 3500,
+      "granatePrecioTotal": 4000,
       "sourceUrl": "https://www.distribuidoraelgranate.com.ar/shop/1113-fecula-de-mandioca-por-1-kg-4147"
     },
     {
@@ -504,12 +504,12 @@
     },
     {
       "nombre": "Aceite",
-      "precio": 4.9333,
+      "precio": 5.1667,
       "unidad": "ml",
       "producto": "Aceite Natura por 3 Litros",
       "granateQty": 3000,
       "granateUnit": "ml",
-      "granatePrecioTotal": 14800,
+      "granatePrecioTotal": 15500,
       "sourceUrl": "https://www.distribuidoraelgranate.com.ar/shop/1279-aceite-natura-por-3-litros-4309"
     },
     {
