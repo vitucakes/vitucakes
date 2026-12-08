@@ -1,5 +1,5 @@
 {
-  "generadoEn": "2026-12-01T19:24:49.900Z",
+  "generadoEn": "2026-12-08T13:18:53.289Z",
   "fuente": "Día",
   "items": [
     {
@@ -54,12 +54,12 @@
     },
     {
       "nombre": "Batata",
-      "precio": 3.79,
+      "precio": 2.99,
       "unidad": "g",
       "producto": "Batata x Kg.",
       "diaQty": 1000,
       "diaUnit": "g",
-      "diaPrecioTotal": 3790,
+      "diaPrecioTotal": 2990,
       "match": "curado"
     },
     {
@@ -124,22 +124,22 @@
     },
     {
       "nombre": "Chocolatada 200ml",
-      "precio": 5.475,
+      "precio": 10.95,
       "unidad": "u",
       "producto": "Nesquik Extra Cacao Chocolatada Listo Para Tomar X 200 Ml.",
       "diaQty": 200,
       "diaUnit": "u",
-      "diaPrecioTotal": 1095,
+      "diaPrecioTotal": 2190,
       "match": "curado"
     },
     {
       "nombre": "Chocolate",
-      "precio": 26.9,
+      "precio": 28.125,
       "unidad": "g",
-      "producto": "Chocolate para Taza DIA 100 Gr.",
-      "diaQty": 100,
+      "producto": "Chocolate Con Leche Baton 16 Gr.",
+      "diaQty": 16,
       "diaUnit": "g",
-      "diaPrecioTotal": 2690,
+      "diaPrecioTotal": 450,
       "match": "auto"
     },
     {
@@ -174,12 +174,12 @@
     },
     {
       "nombre": "Crema de leche",
-      "precio": 11.5,
+      "precio": 11.75,
       "unidad": "g",
-      "producto": "Crema De Leche Dia 200 Ml.",
+      "producto": "Crema de Leche DIA Larga Vida 200 Ml.",
       "diaQty": 200,
       "diaUnit": "ml",
-      "diaPrecioTotal": 2300,
+      "diaPrecioTotal": 2350,
       "match": "curado"
     },
     {
@@ -254,12 +254,12 @@
     },
     {
       "nombre": "Harina 000",
-      "precio": 1.039,
+      "precio": 0.785,
       "unidad": "g",
-      "producto": "Harina De Trigo 000 Chacabuco 1 Kg.",
+      "producto": "Harina Canepa 000 1 Kg.",
       "diaQty": 1000,
       "diaUnit": "g",
-      "diaPrecioTotal": 1039,
+      "diaPrecioTotal": 785,
       "match": "curado"
     },
     {
@@ -294,12 +294,12 @@
     },
     {
       "nombre": "Jamón cocido",
-      "precio": 35.2467,
+      "precio": 34.9267,
       "unidad": "g",
       "producto": "Jamón Cocido Lario Feteado 150 Gr.",
       "diaQty": 150,
       "diaUnit": "g",
-      "diaPrecioTotal": 5287,
+      "diaPrecioTotal": 5239,
       "match": "curado"
     },
     {
@@ -334,12 +334,12 @@
     },
     {
       "nombre": "LECHE CONDENSADA",
-      "precio": 7.1772,
+      "precio": 7.1835,
       "unidad": "g",
       "producto": "Leche Condensada Descremada Nestle x 395 Gr.",
       "diaQty": 395,
       "diaUnit": "g",
-      "diaPrecioTotal": 2835,
+      "diaPrecioTotal": 2837.5,
       "match": "auto"
     },
     {
@@ -534,12 +534,12 @@
     },
     {
       "nombre": "Queso semiduro",
-      "precio": 10.6552,
+      "precio": 11,
       "unidad": "g",
       "producto": "Queso Cremoso Clásico Dia 290 Gr.",
       "diaQty": 290,
       "diaUnit": "g",
-      "diaPrecioTotal": 3090,
+      "diaPrecioTotal": 3190,
       "match": "curado"
     },
     {
@@ -584,12 +584,12 @@
     },
     {
       "nombre": "Tomate cherry",
-      "precio": 7.99,
+      "precio": 5.99,
       "unidad": "g",
       "producto": "Tomate Cherry x Kg.",
       "diaQty": 1000,
       "diaUnit": "g",
-      "diaPrecioTotal": 7990,
+      "diaPrecioTotal": 5990,
       "match": "curado"
     },
     {
@@ -624,22 +624,22 @@
     },
     {
       "nombre": "Leche condensada",
-      "precio": 7.1772,
+      "precio": 7.1835,
       "unidad": "g",
       "producto": "Leche Condensada Descremada Nestle x 395 Gr.",
       "diaQty": 395,
       "diaUnit": "g",
-      "diaPrecioTotal": 2835,
+      "diaPrecioTotal": 2837.5,
       "match": "curado"
     },
     {
       "nombre": "Limas",
-      "precio": 6.59,
+      "precio": 6.29,
       "unidad": "g",
       "producto": "Lima x 1 Kg.",
       "diaQty": 1000,
       "diaUnit": "g",
-      "diaPrecioTotal": 6590,
+      "diaPrecioTotal": 6290,
       "match": "curado"
     },
     {
