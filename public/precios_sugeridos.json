@@ -1,5 +1,5 @@
 {
-  "generadoEn": "2026-12-01T18:58:51.903Z",
+  "generadoEn": "2026-12-08T13:00:10.583Z",
   "fuente": "Distribuidora El Granate",
   "items": [
     {
@@ -124,12 +124,12 @@
     },
     {
       "nombre": "Chocolate",
-      "precio": 11,
+      "precio": 12,
       "unidad": "g",
       "producto": "Chocolate Alpino Pins Con Leche por 1 Kg",
       "granateQty": 1000,
       "granateUnit": "g",
-      "granatePrecioTotal": 11000,
+      "granatePrecioTotal": 12000,
       "sourceUrl": "https://www.distribuidoraelgranate.com.ar/shop/1575-chocolate-alpino-pins-con-leche-por-1-kg-4592"
     },
     {
@@ -374,12 +374,12 @@
     },
     {
       "nombre": "Queso Crema",
-      "precio": 7,
+      "precio": 7.5,
       "unidad": "g",
       "producto": "Queso crema La Paulina por 4kg",
       "granateQty": 4000,
       "granateUnit": "g",
-      "granatePrecioTotal": 28000,
+      "granatePrecioTotal": 30000,
       "sourceUrl": "https://www.distribuidoraelgranate.com.ar/shop/1658-queso-crema-la-paulina-por-4kg-4823"
     },
     {
