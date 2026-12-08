@@ -1,5 +1,5 @@
 {
-  "generadoEn": "2026-12-01T19:36:14.408Z",
+  "generadoEn": "2026-12-08T13:28:22.882Z",
   "competidoras": [
     {
       "id": "candelitte",
@@ -105,11 +105,32 @@
           "url": "https://candelitte.mitiendanube.com/productos/alimonada/"
         },
         {
+          "slug": "cakelova-kthwx",
+          "nombre": "Cakelova",
+          "descripcion": "Cakelova Una Pavlova reversionada, rica y abundante, perfecta para estas fiestas! Base de merengue seco, dulce de leche, pionono de vainilla, crema chantilly...",
+          "precio": 62900,
+          "url": "https://candelitte.mitiendanube.com/productos/cakelova-kthwx/"
+        },
+        {
           "slug": "box-shots-dulces-krcc2",
           "nombre": "Box Shots Dulces",
           "descripcion": "Box Shots Dulces ¡Un mix irresistible para compartir y disfrutar! Nuestra box incluye 16 shots dulces en cuatro variedades: • 4 Cheesecake de frutos rojos • ...",
           "precio": 65900,
           "url": "https://candelitte.mitiendanube.com/productos/box-shots-dulces-krcc2/"
+        },
+        {
+          "slug": "box-fiestas-petits-1tp7e",
+          "nombre": "Box Petits",
+          "descripcion": "✨ Box Fiestas – Petits ✨ ¡Un mix de pequeños placeres para disfrutar en estas fiestas! ❤️ Una selección de 16 mini shots...",
+          "precio": 45000,
+          "url": "https://candelitte.mitiendanube.com/productos/box-fiestas-petits-1tp7e/"
+        },
+        {
+          "slug": "box-fiestas-mix-rjrhx",
+          "nombre": "Box Petits",
+          "descripcion": "✨ Box Petits – Mix ✨ ¡Una combinación de clásicos y sabores irresistibles para disfrutar en cada bocado! ❤️ Un box con 18 peque...",
+          "precio": 35000,
+          "url": "https://candelitte.mitiendanube.com/productos/box-fiestas-mix-rjrhx/"
         }
       ],
       "errores": [
@@ -122,7 +143,7 @@
           "error": "sin precio"
         }
       ],
-      "updatedAt": "2026-12-01T19:36:15.636Z"
+      "updatedAt": "2026-12-08T13:28:23.890Z"
     },
     {
       "id": "memo-la-pasteleria",
@@ -257,7 +278,7 @@
         }
       ],
       "errores": [],
-      "updatedAt": "2026-12-01T19:36:18.034Z"
+      "updatedAt": "2026-12-08T13:28:25.960Z"
     },
     {
       "id": "silnari",
@@ -540,11 +561,15 @@
       ],
       "errores": [
         {
+          "url": "https://www.silnari.com/tortas-y-tartas/lata-personalizada-x-10-galletitas-artesanales-de-manteca-souvenir-y-eventos",
+          "error": "sin precio"
+        },
+        {
           "url": "https://www.silnari.com/tortas-y-tartas/mini-cakes-para-eventos",
           "error": "sin precio"
         }
       ],
-      "updatedAt": "2026-12-01T19:36:23.140Z"
+      "updatedAt": "2026-12-08T13:28:30.292Z"
     },
     {
       "id": "delicias-del-corazon",
@@ -1743,7 +1768,7 @@
         }
       ],
       "errores": [],
-      "updatedAt": "2026-12-01T19:36:45.452Z"
+      "updatedAt": "2026-12-08T13:28:52.769Z"
     },
     {
       "id": "natis-pasteleria",
@@ -2185,24 +2210,27 @@
           "url": "https://www.natispasteleria.com.ar/productos/huevo-bombona-sin-azucar/"
         },
         {
-          "slug": "porcion-snicker-u5qmg",
-          "nombre": "Porcion Snicker",
-          "descripcion": "Vegana, sin trigo y sin azucar Base sablee de cacao endulzada con eritritol, caramelo salado de datil con mani tostado y ganache de chocolate semiamargo sin ...",
-          "precio": 14450,
-          "url": "https://www.natispasteleria.com.ar/productos/porcion-snicker-u5qmg/"
+          "slug": "huevo-key-lime-pie-sin-azucar",
+          "nombre": "Huevo Key lime pie",
+          "descripcion": "Huevo vegano y sin azúcar. Media cáscara de chocolate cobertura semiamargo sin azúcar relleno de cremoso de lima y crema tipo chantilly casera a base de cajú...",
+          "precio": 49300,
+          "url": "https://www.natispasteleria.com.ar/productos/huevo-key-lime-pie-sin-azucar/"
+        },
+        {
+          "slug": "rosca-de-pascua",
+          "nombre": "Rosca de Pascua",
+          "descripcion": "Rosca de Pascua vegana, sin trigo y sin azúcar. Rosca 100% a base de plantas, sin harina de trigo y sin azúcar. La masa esta endulzada con dátiles y la crema...",
+          "precio": 47500,
+          "url": "https://www.natispasteleria.com.ar/productos/rosca-de-pascua/"
         }
       ],
       "errores": [
         {
-          "url": "https://www.natispasteleria.com.ar/productos/huevo-key-lime-pie-sin-azucar/",
-          "error": "sin precio"
-        },
-        {
-          "url": "https://www.natispasteleria.com.ar/productos/rosca-de-pascua/",
-          "error": "sin precio"
-        },
-        {
           "url": "https://www.natispasteleria.com.ar/productos/bombona-sin-azucar/",
+          "error": "sin precio"
+        },
+        {
+          "url": "https://www.natispasteleria.com.ar/productos/porcion-snicker-u5qmg/",
           "error": "sin precio"
         },
         {
@@ -2234,7 +2262,7 @@
           "error": "sin precio"
         }
       ],
-      "updatedAt": "2026-12-01T19:36:50.326Z"
+      "updatedAt": "2026-12-08T13:28:57.578Z"
     }
   ]
 }
