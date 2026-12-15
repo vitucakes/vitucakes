@@ -1,5 +1,5 @@
 {
-  "generadoEn": "2026-12-08T13:00:10.583Z",
+  "generadoEn": "2026-12-15T21:27:55.316Z",
   "fuente": "Distribuidora El Granate",
   "items": [
     {
@@ -316,11 +316,11 @@
       "nombre": "Pasta ballina",
       "precio": 8,
       "unidad": "g",
-      "producto": "Pasta Ballina 500 Grs Fórmula H",
+      "producto": "Pasta Ballina 500 Grs Fórmula H sabor dulce de leche",
       "granateQty": 500,
       "granateUnit": "g",
       "granatePrecioTotal": 4000,
-      "sourceUrl": "https://www.distribuidoraelgranate.com.ar/shop/1177-pasta-ballina-500-grs-formula-h-4211"
+      "sourceUrl": "https://www.distribuidoraelgranate.com.ar/shop/1177-pasta-ballina-500-grs-formula-h-sabor-dulce-de-leche-4211"
     },
     {
       "nombre": "Pasta de goma",
@@ -634,12 +634,12 @@
     },
     {
       "nombre": "Lata de durazno",
-      "precio": 3800,
+      "precio": 4500,
       "unidad": "u",
       "producto": "Duraznos por 850 Grs",
       "granateQty": 1,
       "granateUnit": "u",
-      "granatePrecioTotal": 3800,
+      "granatePrecioTotal": 4500,
       "sourceUrl": "https://www.distribuidoraelgranate.com.ar/shop/1380-duraznos-por-850-grs-4403"
     },
     {
