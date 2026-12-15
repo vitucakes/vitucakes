@@ -1,5 +1,5 @@
 {
-  "generadoEn": "2026-12-08T13:28:22.882Z",
+  "generadoEn": "2026-12-15T21:53:52.720Z",
   "competidoras": [
     {
       "id": "candelitte",
@@ -143,7 +143,7 @@
           "error": "sin precio"
         }
       ],
-      "updatedAt": "2026-12-08T13:28:23.890Z"
+      "updatedAt": "2026-12-15T21:53:53.730Z"
     },
     {
       "id": "memo-la-pasteleria",
@@ -278,7 +278,7 @@
         }
       ],
       "errores": [],
-      "updatedAt": "2026-12-08T13:28:25.960Z"
+      "updatedAt": "2026-12-15T21:53:55.605Z"
     },
     {
       "id": "silnari",
@@ -312,6 +312,13 @@
           "descripcion": "⚠️ ¡Preventa exclusiva con descuento hasta el 01/12 inclusive o hasta agotar stock! Edición limitada, pocas unidades disponibles.Panettone Artesanal de Autor (500 g) - Silnar",
           "precio": 29000,
           "url": "https://www.silnari.com/navidad/panettone-artesanal-500g"
+        },
+        {
+          "slug": "caja-desayuno-merienda",
+          "nombre": "CAJA DESAYUNO MERIENDA",
+          "descripcion": "CAJA CELEBRACIÓN Para la que nos enseñó que el amor se demuestra en los detalles 🤍Creamos una caja pensada para emocionarla desde que la ve. Presentación caja kraft con ramo",
+          "precio": 90000,
+          "url": "https://www.silnari.com/tortas-y-tartas/caja-desayuno-merienda"
         },
         {
           "slug": "torta-de-chocolate-con-mousse-de-baileys",
@@ -361,6 +368,13 @@
           "descripcion": "20 recetas nuevas para los que ya no se conforman con poco.El segundo volumen de la colección trae tortas, cookies, panes artesanales y mucho más. Recetas probadas, con el sello",
           "precio": 45980,
           "url": "https://www.silnari.com/e-book/las-recetas-de-silnari-vol-ii"
+        },
+        {
+          "slug": "genoisse-de-frutillas-con-chantilly",
+          "nombre": "Genoisse de Frutillas con Chantilly",
+          "descripcion": "Genoisse de vainilla húmeda con almíbar de naranja rellena de con crema chantilly y muchas frutillas.",
+          "precio": 71500,
+          "url": "https://www.silnari.com/tortas-y-tartas/genoisse-de-frutillas-con-chantilly"
         },
         {
           "slug": "banoffee",
@@ -459,6 +473,13 @@
           "descripcion": "La experiencia siciliana en tu casa.Todo lo que necesitás para armar y disfrutar 6 cannoli auténticos: los tubos crocantes, una manga de relleno a tu elección y los toppings ya",
           "precio": 44000,
           "url": "https://www.silnari.com/cannoli-siciliani/kit-cannoli-para-armar"
+        },
+        {
+          "slug": "torta-arco-iris",
+          "nombre": "Torta Arco Iris",
+          "descripcion": "Siete capas de color y una sonrisa garantizada.La Torta Arco Iris es nuestra creación más vistosa: siete capas de bizcochuelo de colores vibrantes, unidas por una suave crema de",
+          "precio": 160000,
+          "url": "https://www.silnari.com/tortas-y-tartas/torta-arco-iris"
         },
         {
           "slug": "mousse-de-chocolate",
@@ -569,7 +590,7 @@
           "error": "sin precio"
         }
       ],
-      "updatedAt": "2026-12-08T13:28:30.292Z"
+      "updatedAt": "2026-12-15T21:53:59.568Z"
     },
     {
       "id": "delicias-del-corazon",
@@ -1768,7 +1789,7 @@
         }
       ],
       "errores": [],
-      "updatedAt": "2026-12-08T13:28:52.769Z"
+      "updatedAt": "2026-12-15T21:54:22.747Z"
     },
     {
       "id": "natis-pasteleria",
@@ -2222,47 +2243,73 @@
           "descripcion": "Rosca de Pascua vegana, sin trigo y sin azúcar. Rosca 100% a base de plantas, sin harina de trigo y sin azúcar. La masa esta endulzada con dátiles y la crema...",
           "precio": 47500,
           "url": "https://www.natispasteleria.com.ar/productos/rosca-de-pascua/"
+        },
+        {
+          "slug": "bombona-sin-azucar",
+          "nombre": "Bombona",
+          "descripcion": "Torta vegana, sin gluten y sin azúcar. Base de chocolate con almendras, cremoso de chocolate semiamargo y praline de frutas secas (almendras, avellanas y man...",
+          "precio": 120000,
+          "url": "https://www.natispasteleria.com.ar/productos/bombona-sin-azucar/"
+        },
+        {
+          "slug": "porcion-snicker-u5qmg",
+          "nombre": "Porcion Snicker",
+          "descripcion": "Vegana, sin trigo y sin azucar Base sablee de cacao endulzada con eritritol, caramelo salado de datil con mani tostado y ganache de chocolate semiamargo sin ...",
+          "precio": 14450,
+          "url": "https://www.natispasteleria.com.ar/productos/porcion-snicker-u5qmg/"
+        },
+        {
+          "slug": "tarta-snicker-54r3y",
+          "nombre": "Tarta Snicker",
+          "descripcion": "Vegana, sin trigo y sin azucar Base sablee de cacao endulzada con eritritol, caramelo salado de datil con mani tostado y ganache de chocolate semiamargo sin ...",
+          "precio": 86000,
+          "url": "https://www.natispasteleria.com.ar/productos/tarta-snicker-54r3y/"
+        },
+        {
+          "slug": "tableta-key-lime-pie-wgodv",
+          "nombre": "Tableta Key lime pie",
+          "descripcion": "Carcasa de Chocolate semiamargo cobertura sin azúcar, relleno de cremoso de lima con crunchy de coco Sin lácteos, huevo, harina ni azúcar Pesa aprox 300g Con...",
+          "precio": 38500,
+          "url": "https://www.natispasteleria.com.ar/productos/tableta-key-lime-pie-wgodv/"
+        },
+        {
+          "slug": "tableta-frambuesa-y-pistacho-1e5y7",
+          "nombre": "Tableta Frambuesa y Pistacho",
+          "descripcion": "Carcasa de Chocolate semiamargo cobertura sin azúcar, relleno de pulpa concentrada de frambuesa y pistachos tostados. Sin lácteos, huevo, harina ni azúcar Pe...",
+          "precio": 47500,
+          "url": "https://www.natispasteleria.com.ar/productos/tableta-frambuesa-y-pistacho-1e5y7/"
+        },
+        {
+          "slug": "tableta-chocomani-ok236",
+          "nombre": "Tableta Chocomani",
+          "descripcion": "Carcasa de Chocolate semiamargo cobertura sin azúcar, relleno de ganache de maní y maní tostado Sin lácteos, huevo, harina ni azúcar Pesa aprox 300g Conserva...",
+          "precio": 38500,
+          "url": "https://www.natispasteleria.com.ar/productos/tableta-chocomani-ok236/"
+        },
+        {
+          "slug": "tableta-almendra-chai-1tdht",
+          "nombre": "Tableta almendra chai",
+          "descripcion": "Carcasa de Chocolate semiamargo cobertura sin azúcar, relleno de ganache de chocolate especiada (canela, jengibre y cardamomo) con almendras tostadas. Sin lá...",
+          "precio": 45400,
+          "url": "https://www.natispasteleria.com.ar/productos/tableta-almendra-chai-1tdht/"
+        },
+        {
+          "slug": "porcion-frutillas-con-pastelera-1y6qb",
+          "nombre": "Porcion Frutillas con pastelera",
+          "descripcion": "Torta vegana, sin gluten y sin azúcar refinada. Base sableé de almendras endulzada con azucar de coco, cremoso de vainilla a base de castañas de cajú endulza...",
+          "precio": 14200,
+          "url": "https://www.natispasteleria.com.ar/productos/porcion-frutillas-con-pastelera-1y6qb/"
+        },
+        {
+          "slug": "frutillas-con-pastelera-1y2y9",
+          "nombre": "Frutillas con pastelera",
+          "descripcion": "Torta vegana, sin gluten y sin azúcar refinada. Base sableé de almendras endulzada con azucar de coco, cremoso de vainilla a base de castañas de cajú endulza...",
+          "precio": 88400,
+          "url": "https://www.natispasteleria.com.ar/productos/frutillas-con-pastelera-1y2y9/"
         }
       ],
-      "errores": [
-        {
-          "url": "https://www.natispasteleria.com.ar/productos/bombona-sin-azucar/",
-          "error": "sin precio"
-        },
-        {
-          "url": "https://www.natispasteleria.com.ar/productos/porcion-snicker-u5qmg/",
-          "error": "sin precio"
-        },
-        {
-          "url": "https://www.natispasteleria.com.ar/productos/tarta-snicker-54r3y/",
-          "error": "sin precio"
-        },
-        {
-          "url": "https://www.natispasteleria.com.ar/productos/tableta-key-lime-pie-wgodv/",
-          "error": "sin precio"
-        },
-        {
-          "url": "https://www.natispasteleria.com.ar/productos/tableta-frambuesa-y-pistacho-1e5y7/",
-          "error": "sin precio"
-        },
-        {
-          "url": "https://www.natispasteleria.com.ar/productos/tableta-chocomani-ok236/",
-          "error": "sin precio"
-        },
-        {
-          "url": "https://www.natispasteleria.com.ar/productos/tableta-almendra-chai-1tdht/",
-          "error": "sin precio"
-        },
-        {
-          "url": "https://www.natispasteleria.com.ar/productos/porcion-frutillas-con-pastelera-1y6qb/",
-          "error": "sin precio"
-        },
-        {
-          "url": "https://www.natispasteleria.com.ar/productos/frutillas-con-pastelera-1y2y9/",
-          "error": "sin precio"
-        }
-      ],
-      "updatedAt": "2026-12-08T13:28:57.578Z"
+      "errores": [],
+      "updatedAt": "2026-12-15T21:54:24.518Z"
     }
   ]
 }
