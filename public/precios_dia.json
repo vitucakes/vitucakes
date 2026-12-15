@@ -1,15 +1,15 @@
 {
-  "generadoEn": "2026-12-08T13:18:53.289Z",
+  "generadoEn": "2026-12-15T21:45:34.947Z",
   "fuente": "Día",
   "items": [
     {
       "nombre": "Aceite",
-      "precio": 3.83,
+      "precio": 3.9667,
       "unidad": "ml",
       "producto": "Aceite de Girasol Dia 1,5 Lt.",
       "diaQty": 1500,
       "diaUnit": "ml",
-      "diaPrecioTotal": 5745,
+      "diaPrecioTotal": 5950,
       "match": "curado"
     },
     {
@@ -134,22 +134,22 @@
     },
     {
       "nombre": "Chocolate",
-      "precio": 28.125,
+      "precio": 39.1111,
       "unidad": "g",
-      "producto": "Chocolate Con Leche Baton 16 Gr.",
-      "diaQty": 16,
+      "producto": "Chocolate Milka Chocopause 45 Gr.",
+      "diaQty": 45,
       "diaUnit": "g",
-      "diaPrecioTotal": 450,
+      "diaPrecioTotal": 1760,
       "match": "auto"
     },
     {
       "nombre": "Chocolinas",
-      "precio": 10.9922,
+      "precio": 11.5698,
       "unidad": "g",
       "producto": "Galletitas Negro Chocolinas 258 Gr.",
       "diaQty": 258,
       "diaUnit": "g",
-      "diaPrecioTotal": 2836,
+      "diaPrecioTotal": 2985,
       "match": "curado"
     },
     {
@@ -334,12 +334,12 @@
     },
     {
       "nombre": "LECHE CONDENSADA",
-      "precio": 7.1835,
+      "precio": 7.1772,
       "unidad": "g",
       "producto": "Leche Condensada Descremada Nestle x 395 Gr.",
       "diaQty": 395,
       "diaUnit": "g",
-      "diaPrecioTotal": 2837.5,
+      "diaPrecioTotal": 2835,
       "match": "auto"
     },
     {
@@ -484,12 +484,12 @@
     },
     {
       "nombre": "Oreos",
-      "precio": 20.1695,
+      "precio": 18.4,
       "unidad": "g",
-      "producto": "Galletitas Oreo Rellenas con Crema Sabor Original 354 Gr.",
-      "diaQty": 354,
+      "producto": "Galletitas Oreo Mini Rellenas Con Crema Sabor Original 50 Gr.",
+      "diaQty": 50,
       "diaUnit": "g",
-      "diaPrecioTotal": 7140,
+      "diaPrecioTotal": 920,
       "match": "curado"
     },
     {
@@ -624,12 +624,12 @@
     },
     {
       "nombre": "Leche condensada",
-      "precio": 7.1835,
+      "precio": 7.1772,
       "unidad": "g",
       "producto": "Leche Condensada Descremada Nestle x 395 Gr.",
       "diaQty": 395,
       "diaUnit": "g",
-      "diaPrecioTotal": 2837.5,
+      "diaPrecioTotal": 2835,
       "match": "curado"
     },
     {
