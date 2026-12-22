@@ -1,15 +1,15 @@
 {
-  "generadoEn": "2026-12-15T21:45:34.947Z",
+  "generadoEn": "2026-12-22T08:59:58.553Z",
   "fuente": "Día",
   "items": [
     {
       "nombre": "Aceite",
-      "precio": 3.9667,
+      "precio": 2.7778,
       "unidad": "ml",
-      "producto": "Aceite de Girasol Dia 1,5 Lt.",
-      "diaQty": 1500,
+      "producto": "Aceite de Girasol Dia 900 Ml.",
+      "diaQty": 900,
       "diaUnit": "ml",
-      "diaPrecioTotal": 5950,
+      "diaPrecioTotal": 2500,
       "match": "curado"
     },
     {
@@ -46,7 +46,7 @@
       "nombre": "Baggio",
       "precio": 999,
       "unidad": "u",
-      "producto": "Jugo Listo Con Vitaminas Naranja Baggio 200 Ml.",
+      "producto": "Jugo Listo Multifrutas Con Vitaminas Baggio 200 Ml.",
       "diaQty": 1,
       "diaUnit": "u",
       "diaPrecioTotal": 999,
@@ -104,12 +104,12 @@
     },
     {
       "nombre": "Cebolla",
-      "precio": 2.19,
+      "precio": 1.39,
       "unidad": "g",
-      "producto": "Cebolla Comercial en bolsa malla x Kg.",
+      "producto": "Cebolla Elegida Premium x Kg.",
       "diaQty": 1000,
       "diaUnit": "g",
-      "diaPrecioTotal": 2190,
+      "diaPrecioTotal": 1390,
       "match": "curado"
     },
     {
@@ -134,12 +134,12 @@
     },
     {
       "nombre": "Chocolate",
-      "precio": 39.1111,
+      "precio": 41,
       "unidad": "g",
-      "producto": "Chocolate Milka Chocopause 45 Gr.",
-      "diaQty": 45,
+      "producto": "Chocolate para Taza Bonafide 100 Gr.",
+      "diaQty": 100,
       "diaUnit": "g",
-      "diaPrecioTotal": 1760,
+      "diaPrecioTotal": 4100,
       "match": "auto"
     },
     {
@@ -174,22 +174,22 @@
     },
     {
       "nombre": "Crema de leche",
-      "precio": 11.75,
+      "precio": 9.009,
       "unidad": "g",
-      "producto": "Crema de Leche DIA Larga Vida 200 Ml.",
-      "diaQty": 200,
+      "producto": "Crema De Leche Para Cocinar Las Tres Niñas 500 Ml.",
+      "diaQty": 500,
       "diaUnit": "ml",
-      "diaPrecioTotal": 2350,
+      "diaPrecioTotal": 4504.5,
       "match": "curado"
     },
     {
       "nombre": "Dulce de leche",
-      "precio": 7.1,
+      "precio": 4.5,
       "unidad": "g",
-      "producto": "Dulce de Leche DIA 1 Kg.",
-      "diaQty": 1000,
+      "producto": "Dulce de Leche Dia 400 Gr.",
+      "diaQty": 400,
       "diaUnit": "g",
-      "diaPrecioTotal": 7100,
+      "diaPrecioTotal": 1800,
       "match": "curado"
     },
     {
@@ -214,32 +214,32 @@
     },
     {
       "nombre": "frutos rojos congelados",
-      "precio": 24.2571,
+      "precio": 17.7714,
       "unidad": "g",
       "producto": "Frutos Rojos Congelados Dia 350 Gr.",
       "diaQty": 350,
       "diaUnit": "g",
-      "diaPrecioTotal": 8490,
+      "diaPrecioTotal": 6220,
       "match": "curado"
     },
     {
       "nombre": "Galletitas lincoln",
-      "precio": 12.0915,
+      "precio": 12.9194,
       "unidad": "g",
       "producto": "Galletitas Dulces Lincoln Clásicas Terrabusi Tripack 459 Gr.",
       "diaQty": 459,
       "diaUnit": "g",
-      "diaPrecioTotal": 5550,
+      "diaPrecioTotal": 5930,
       "match": "curado"
     },
     {
       "nombre": "Gelatina Sin Sabor",
-      "precio": 52.5,
+      "precio": 48.2857,
       "unidad": "g",
-      "producto": "Gelatina Reducida Sabor Frambuesa 20 Gr.",
-      "diaQty": 20,
+      "producto": "Gelatina Sin Sabor Exquisita 14 Gr.",
+      "diaQty": 14,
       "diaUnit": "g",
-      "diaPrecioTotal": 1050,
+      "diaPrecioTotal": 676,
       "match": "auto"
     },
     {
@@ -254,12 +254,12 @@
     },
     {
       "nombre": "Harina 000",
-      "precio": 0.785,
+      "precio": 0.77,
       "unidad": "g",
-      "producto": "Harina Canepa 000 1 Kg.",
+      "producto": "Harina 000  Caserita 1 Kg.",
       "diaQty": 1000,
       "diaUnit": "g",
-      "diaPrecioTotal": 785,
+      "diaPrecioTotal": 770,
       "match": "curado"
     },
     {
@@ -274,12 +274,12 @@
     },
     {
       "nombre": "Harina leudante",
-      "precio": 1.187,
+      "precio": 0.895,
       "unidad": "g",
-      "producto": "Harina Leudante Caserita 1 Kg.",
+      "producto": "Harina Leudante DIA 1 Kg.",
       "diaQty": 1000,
       "diaUnit": "g",
-      "diaPrecioTotal": 1187,
+      "diaPrecioTotal": 895,
       "match": "curado"
     },
     {
@@ -294,12 +294,12 @@
     },
     {
       "nombre": "Jamón cocido",
-      "precio": 34.9267,
+      "precio": 29.95,
       "unidad": "g",
-      "producto": "Jamón Cocido Lario Feteado 150 Gr.",
-      "diaQty": 150,
+      "producto": "Jamón Cocido Paladini Feteado Fino 200 Gr.",
+      "diaQty": 200,
       "diaUnit": "g",
-      "diaPrecioTotal": 5239,
+      "diaPrecioTotal": 5990,
       "match": "curado"
     },
     {
@@ -314,22 +314,22 @@
     },
     {
       "nombre": "Lata de durazno",
-      "precio": 3190,
+      "precio": 2073.5,
       "unidad": "u",
       "producto": "Durazno en Mitades DIA 820 Gr.",
       "diaQty": 1,
       "diaUnit": "u",
-      "diaPrecioTotal": 3190,
+      "diaPrecioTotal": 2073.5,
       "match": "curado"
     },
     {
       "nombre": "Leche",
-      "precio": 2.39,
+      "precio": 1.79,
       "unidad": "ml",
       "producto": "Leche Entera DIA Larga Vida 1 Lt.",
       "diaQty": 1000,
       "diaUnit": "ml",
-      "diaPrecioTotal": 2390,
+      "diaPrecioTotal": 1790,
       "match": "curado"
     },
     {
@@ -344,22 +344,22 @@
     },
     {
       "nombre": "Lechuga",
-      "precio": 3.99,
+      "precio": 4.69,
       "unidad": "g",
       "producto": "Lechuga x Kg.",
       "diaQty": 1000,
       "diaUnit": "g",
-      "diaPrecioTotal": 3990,
+      "diaPrecioTotal": 4690,
       "match": "auto"
     },
     {
       "nombre": "Levadura",
-      "precio": 9.99,
+      "precio": 9.4,
       "unidad": "g",
-      "producto": "Levadura Familiar Calsa 100 Gr.",
-      "diaQty": 100,
+      "producto": "Levadura Calsa 50 Gr.",
+      "diaQty": 50,
       "diaUnit": "g",
-      "diaPrecioTotal": 999,
+      "diaPrecioTotal": 470,
       "match": "auto"
     },
     {
@@ -374,12 +374,12 @@
     },
     {
       "nombre": "Manteca",
-      "precio": 19.45,
+      "precio": 10.5,
       "unidad": "g",
       "producto": "Manteca DIA Calidad Extra 200 Gr.",
       "diaQty": 200,
       "diaUnit": "g",
-      "diaPrecioTotal": 3890,
+      "diaPrecioTotal": 2100,
       "match": "curado"
     },
     {
@@ -454,12 +454,12 @@
     },
     {
       "nombre": "Nuez",
-      "precio": 59.9,
+      "precio": 39.9,
       "unidad": "g",
       "producto": "Nueces Peladas Dia 100 Gr.",
       "diaQty": 100,
       "diaUnit": "g",
-      "diaPrecioTotal": 5990,
+      "diaPrecioTotal": 3990,
       "match": "curado"
     },
     {
@@ -484,12 +484,12 @@
     },
     {
       "nombre": "Oreos",
-      "precio": 18.4,
+      "precio": 12.9802,
       "unidad": "g",
-      "producto": "Galletitas Oreo Mini Rellenas Con Crema Sabor Original 50 Gr.",
-      "diaQty": 50,
+      "producto": "Galletitas Oreo Rellenas con Crema Sabor Original 354 Gr.",
+      "diaQty": 354,
       "diaUnit": "g",
-      "diaPrecioTotal": 920,
+      "diaPrecioTotal": 4595,
       "match": "curado"
     },
     {
@@ -584,12 +584,12 @@
     },
     {
       "nombre": "Tomate cherry",
-      "precio": 5.99,
+      "precio": 6.59,
       "unidad": "g",
       "producto": "Tomate Cherry x Kg.",
       "diaQty": 1000,
       "diaUnit": "g",
-      "diaPrecioTotal": 5990,
+      "diaPrecioTotal": 6590,
       "match": "curado"
     },
     {
@@ -604,12 +604,12 @@
     },
     {
       "nombre": "Zanahoria",
-      "precio": 2.99,
+      "precio": 1.39,
       "unidad": "g",
       "producto": "Zanahoria x Kg.",
       "diaQty": 1000,
       "diaUnit": "g",
-      "diaPrecioTotal": 2990,
+      "diaPrecioTotal": 1390,
       "match": "curado"
     },
     {
@@ -654,12 +654,12 @@
     },
     {
       "nombre": "Queso Mascarpone",
-      "precio": 20.76,
+      "precio": 15.96,
       "unidad": "g",
       "producto": "Queso Mascarpone Festa 250 Gr.",
       "diaQty": 250,
       "diaUnit": "g",
-      "diaPrecioTotal": 5190,
+      "diaPrecioTotal": 3990,
       "match": "curado"
     },
     {
@@ -684,12 +684,12 @@
     },
     {
       "nombre": "Film",
-      "precio": 4300,
+      "precio": 2795,
       "unidad": "u",
       "producto": "Film Transparente Dia 30 Mt.",
       "diaQty": 1,
       "diaUnit": "u",
-      "diaPrecioTotal": 4300,
+      "diaPrecioTotal": 2795,
       "match": "auto"
     }
   ],
