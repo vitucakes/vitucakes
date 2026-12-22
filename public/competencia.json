@@ -1,5 +1,5 @@
 {
-  "generadoEn": "2026-12-15T21:53:52.720Z",
+  "generadoEn": "2026-12-22T09:15:43.777Z",
   "competidoras": [
     {
       "id": "candelitte",
@@ -143,7 +143,7 @@
           "error": "sin precio"
         }
       ],
-      "updatedAt": "2026-12-15T21:53:53.730Z"
+      "updatedAt": "2026-12-22T09:15:45.406Z"
     },
     {
       "id": "memo-la-pasteleria",
@@ -151,11 +151,11 @@
       "fuente": "https://memolapasteleria.empretienda.com.ar",
       "productos": [
         {
-          "slug": "cremoso-de-limon",
-          "nombre": "CREMOSO DE LIMON",
-          "descripcion": "CREMOSO DE LIMON buenoooo es una tarta muy espectacular, sablee de cacao y tiene un cremoso de limon leche condensada muy lo más!! DECO CREMATamaño 22cm rinde aprox 12 porc",
-          "precio": 55000,
-          "url": "https://memolapasteleria.empretienda.com.ar/alfamola/cremoso-de-limon"
+          "slug": "doble-oreo",
+          "nombre": "Doble oreo",
+          "descripcion": "DOBLE OREO si sos oreo fannnnn no podes dejar de probar esta torta helada!!!!! dos capas de las galletitas mas ricas intercaladas con ddl y crema.. MUUUYYY BOMBA, muy espectacularE",
+          "precio": 59000,
+          "url": "https://memolapasteleria.empretienda.com.ar/tortas-xl/doble-oreo"
         },
         {
           "slug": "desayuno-premium",
@@ -278,7 +278,7 @@
         }
       ],
       "errores": [],
-      "updatedAt": "2026-12-15T21:53:55.605Z"
+      "updatedAt": "2026-12-22T09:15:47.619Z"
     },
     {
       "id": "silnari",
@@ -590,7 +590,7 @@
           "error": "sin precio"
         }
       ],
-      "updatedAt": "2026-12-15T21:53:59.568Z"
+      "updatedAt": "2026-12-22T09:15:53.201Z"
     },
     {
       "id": "delicias-del-corazon",
@@ -1789,7 +1789,7 @@
         }
       ],
       "errores": [],
-      "updatedAt": "2026-12-15T21:54:22.747Z"
+      "updatedAt": "2026-12-22T09:16:15.447Z"
     },
     {
       "id": "natis-pasteleria",
@@ -2309,7 +2309,7 @@
         }
       ],
       "errores": [],
-      "updatedAt": "2026-12-15T21:54:24.518Z"
+      "updatedAt": "2026-12-22T09:16:17.613Z"
     }
   ]
 }
