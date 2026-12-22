@@ -1,5 +1,5 @@
 {
-  "generadoEn": "2026-12-15T21:27:55.316Z",
+  "generadoEn": "2026-12-22T08:40:53.518Z",
   "fuente": "Distribuidora El Granate",
   "items": [
     {
@@ -144,12 +144,12 @@
     },
     {
       "nombre": "Almedras",
-      "precio": 24,
+      "precio": 28,
       "unidad": "g",
       "producto": "Almendras Non Pareil por 1 Kg",
       "granateQty": 1000,
       "granateUnit": "g",
-      "granatePrecioTotal": 24000,
+      "granatePrecioTotal": 28000,
       "sourceUrl": "https://www.distribuidoraelgranate.com.ar/shop/1532-almendras-non-pareil-por-1-kg-4553"
     },
     {
