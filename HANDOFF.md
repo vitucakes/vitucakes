@@ -166,7 +166,7 @@ vitucakes/
 │   ├── update-prices.mjs        # Cron: scrape de El Granate (insumos)
 │   ├── update-precios-dia.mjs   # Cron: precios de insumos en Día (VTEX)
 │   ├── update-competencia.mjs   # Cron: scrape de competidoras (3 plataformas)
-│   ├── backup-firestore.mjs     # Backup semanal de Firestore a backups/ (launchd, domingos 12:00)
+│   ├── backup-firestore.mjs     # Backup semanal de Firestore a backups/ (launchd: chequea a diario 12:00, --si-hace-falta)
 │   └── build-recetas-v2.mjs     # Generó recetas_v2.json (one-shot)
 ├── .github/workflows/
 │   ├── deploy.yml               # Deploy a GH Pages en push a main
@@ -408,7 +408,14 @@ Resumen:
 
 - **Fecha del precio en "Editar insumo"** (pedido del user): debajo de "Precio por X" se lee "Precio del 04/12/2026 · Compra" (fecha + fuente si tiene). Lógica en `utils/insumos.js`: `fechaDelPrecio(insumo, compras)` = la más nueva entre `fechaPrecio` (campo nuevo; si falta, `fechaActualizacion`) y la última compra hecha a ese MISMO precio (si se volvió a pagar igual, el precio sigue vigente). `fechaPrecio` se escribe al aplicar una sugerencia, al cargar total + cantidad en el form y cuando una compra cambia el costo (ahí va la fecha de la compra). Editar solo stock/nombre la conserva. "Tu precio del…" en Actualizar precios usa la misma función. No hubo migración de datos. App le pasa `compras` a InsumosPage, RecetaDetail y ActualizarPreciosPage.
 - `editarInsumo()` (mismo archivo) unifica el guardado del form desde la lista y desde el detalle del producto. De paso corrige que editar un precio **desde el producto** no ponía la fuente en "A mano".
-- ⚠️ **Backup semanal ROTO desde julio (PENDIENTE)**: el launchd `com.vitucakes.backup` da `last exit code = 78 (EX_CONFIG)`, `spawn failed`: no puede abrir su log dentro de la carpeta de Google Drive, así que el script ni arranca. No hubo backups entre 2026-07-05 y 2026-12-26 (ese se corrió a mano, OK). Correrlo a mano: desde la carpeta de Drive, `node scripts/backup-firestore.mjs` con Node 20. Arreglo propuesto: mandar el log a `~/Library/Logs/` y verificar que launchd pueda leer/escribir en Drive.
+- ✅ **Backup semanal ARREGLADO (2026-12-26)**. Estuvo roto en silencio desde el 2026-07-05: el launchd `com.vitucakes.backup` tenía su log DENTRO de Google Drive, launchd no lo puede abrir y el trabajo moría sin arrancar (`last exit code = 78 EX_CONFIG`, `spawn failed`). Además, dos domingos falló por falta de red al despertar la Mac y no reintentaba. Ahora:
+  - Log en `~/Library/Logs/vitucakes-backup.log`. **No volver a ponerlo en Drive.**
+  - Corre **todos los días 12:00** y al iniciar sesión, con `--si-hace-falta`: hace backup solo si el último tiene 7 días o más (un día fallido se recupera al siguiente).
+  - El script reintenta la red (10 s, 30 s, 60 s) y no guarda si insumos o recetas vienen vacíos.
+  - Si falla, notificación de macOS (`terminal-notifier`).
+  - Verificado disparándolo por launchd: lee y escribe en Drive, exit 0.
+  - Chequear salud: `launchctl print gui/$(id -u)/com.vitucakes.backup | grep "last exit"` (tiene que dar 0) y la fecha del último archivo en `backups/`.
+- Dato corregido: "Caja maletin kraf 25x25x15" con `fechaPrecio: 2026-05-23` (los backups muestran que los $982 son de esa fecha; figuraba 29/08 por otra edición).
 
 ### Antes (2026-09-25)
 
