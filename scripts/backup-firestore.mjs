@@ -20,6 +20,9 @@ import { dirname, join } from 'node:path'
 const PROJECT = 'vitucakes'
 const APP_VERSION = '2.1' // igual que BackupPage.jsx
 const KEEP_LAST = 12 // cuántos backups dejar en la carpeta (≈3 meses)
+const CADA_DIAS = 7 // con --si-hace-falta: saltea si el último es más nuevo que esto
+const ESPERAS_MS = [10_000, 30_000, 60_000] // reintentos si no hay red (ej. la Mac recién despierta)
+const ES_BACKUP = /^vitucakes-backup-(\d{4}-\d{2}-\d{2})\.json$/
 
 // clave del backup -> nombre del doc en Firestore (colección "vitucakes")
 const DOCS = {
@@ -54,8 +57,24 @@ function decode(v) {
   return null
 }
 
+async function fetchConReintentos(url) {
+  for (let i = 0; ; i++) {
+    try {
+      return await fetch(url, { signal: AbortSignal.timeout(30_000) })
+    } catch (e) {
+      if (i >= ESPERAS_MS.length) throw e
+      await new Promise((ok) => setTimeout(ok, ESPERAS_MS[i]))
+    }
+  }
+}
+
+// Backups que hay en la carpeta, del más viejo al más nuevo.
+async function listarBackups(dir) {
+  return (await readdir(dir)).filter((f) => ES_BACKUP.test(f)).sort()
+}
+
 async function fetchDoc(docName) {
-  const res = await fetch(`${BASE}/${docName}`)
+  const res = await fetchConReintentos(`${BASE}/${docName}`)
   if (res.status === 404) return undefined // doc inexistente → se trata como vacío
   if (!res.ok) throw new Error(`GET ${docName} -> HTTP ${res.status}`)
   const json = await res.json()
@@ -63,6 +82,21 @@ async function fetchDoc(docName) {
 }
 
 async function main() {
+  const repoRoot = join(dirname(fileURLToPath(import.meta.url)), '..')
+  const dir = join(repoRoot, 'backups')
+  await mkdir(dir, { recursive: true })
+
+  // Modo programado: launchd lo corre todos los días, pero solo hace backup si
+  // el último ya tiene CADA_DIAS. Así un día que falla se recupera al siguiente.
+  if (process.argv.includes('--si-hace-falta')) {
+    const ultimo = (await listarBackups(dir)).pop()
+    const dias = ultimo ? (Date.now() - Date.parse(ultimo.match(ES_BACKUP)[1])) / 86_400_000 : Infinity
+    if (dias < CADA_DIAS) {
+      console.log(`[${new Date().toISOString()}] al día (último: ${ultimo})`)
+      return
+    }
+  }
+
   const datos = {}
   let totalItems = 0
   for (const [key, docName] of Object.entries(DOCS)) {
@@ -73,6 +107,11 @@ async function main() {
     if (Array.isArray(arr)) totalItems += arr.length
   }
 
+  // Nunca guardar un backup vacío: con la poda, terminaría desplazando a los buenos.
+  for (const key of ['vitucakes_insumos', 'vitucakes_recetas']) {
+    if (!datos[key]?.length) throw new Error(`${key} vino vacío, no guardo el backup`)
+  }
+
   const payload = {
     app: 'vitucakes',
     version: APP_VERSION,
@@ -80,10 +119,6 @@ async function main() {
     origen: 'backup-automatico',
     datos,
   }
-
-  const repoRoot = join(dirname(fileURLToPath(import.meta.url)), '..')
-  const dir = join(repoRoot, 'backups')
-  await mkdir(dir, { recursive: true })
 
   const fecha = new Date().toISOString().slice(0, 10)
   const filename = `vitucakes-backup-${fecha}.json`
@@ -95,9 +130,7 @@ async function main() {
   await rename(tmpPath, finalPath)
 
   // Poda: dejar solo los KEEP_LAST más recientes.
-  const files = (await readdir(dir))
-    .filter((f) => /^vitucakes-backup-\d{4}-\d{2}-\d{2}\.json$/.test(f))
-    .sort()
+  const files = await listarBackups(dir)
   const sobran = files.slice(0, Math.max(0, files.length - KEEP_LAST))
   for (const f of sobran) await unlink(join(dir, f))
 
