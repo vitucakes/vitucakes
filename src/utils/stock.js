@@ -99,6 +99,7 @@ export function aplicarCompraAInsumos(insumos, compra) {
         next.precioPorUnidad = round2(precioUnit)
         next.fuentePrecio = 'Compra'
         next.fechaActualizacion = hoy
+        next.fechaPrecio = compra.fecha || hoy
         next.updatedAt = Date.now()
       }
     }

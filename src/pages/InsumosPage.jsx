@@ -2,6 +2,7 @@ import { useState } from 'react'
 import InsumoEditSheet from '../components/InsumoEditSheet'
 import { useEditGate, LockToggle } from '../hooks/useEditGate'
 import { stockDe, fmtCant } from '../utils/stock'
+import { editarInsumo } from '../utils/insumos'
 
 const todayISO = () => new Date().toISOString().slice(0, 10)
 
@@ -11,7 +12,7 @@ const formatDate = (iso) => {
   return `${d}/${m}/${y}`
 }
 
-export default function InsumosPage({ insumos, setInsumos, recetas = [], onActualizarPrecios, onRevisarStock }) {
+export default function InsumosPage({ insumos, setInsumos, recetas = [], compras = [], onActualizarPrecios, onRevisarStock }) {
   const [open, setOpen] = useState(false)
   const [editing, setEditing] = useState(null) // insumo a editar, o null = nuevo
   const [search, setSearch] = useState('')
@@ -39,22 +40,11 @@ export default function InsumosPage({ insumos, setInsumos, recetas = [], onActua
 
   const handleSubmit = (data) => {
     if (editing) {
-      setInsumos((prev) =>
-        prev.map((i) => {
-          if (i.id !== editing.id) return i
-          // Si tocó el precio a mano, la fuente pasa a "A mano"; si no, se conserva
-          // (ej. cambió solo el nombre/unidad y el precio venía de Día/El Granate).
-          // OJO: si el insumo no tiene fuentePrecio, NO escribir la clave en
-          // undefined — Firestore rechaza el documento entero y no guarda nada.
-          const next = { ...i, ...data, fechaActualizacion: todayISO(), updatedAt: Date.now() }
-          if (data.precioPorUnidad !== editing.precioPorUnidad) next.fuentePrecio = 'A mano'
-          return next
-        }),
-      )
+      setInsumos((prev) => prev.map((i) => (i.id === editing.id ? editarInsumo(i, data, editing) : i)))
     } else {
       setInsumos((prev) => [
         ...prev,
-        { id: crypto.randomUUID(), ...data, fechaActualizacion: todayISO(), updatedAt: Date.now(), fuentePrecio: 'A mano' },
+        { id: crypto.randomUUID(), ...data, fechaActualizacion: todayISO(), fechaPrecio: todayISO(), updatedAt: Date.now(), fuentePrecio: 'A mano' },
       ])
     }
     setOpen(false)
@@ -177,7 +167,7 @@ export default function InsumosPage({ insumos, setInsumos, recetas = [], onActua
       )}
 
       {/* Form sheet (crear / editar) */}
-      <InsumoEditSheet isOpen={open} insumo={editing} onClose={() => setOpen(false)} onSubmit={handleSubmit} />
+      <InsumoEditSheet isOpen={open} insumo={editing} compras={compras} onClose={() => setOpen(false)} onSubmit={handleSubmit} />
 
       {/* Delete confirm */}
       {deleteId && (() => {

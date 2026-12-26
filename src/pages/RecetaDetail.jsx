@@ -5,10 +5,9 @@ import { proponerSugerencia, matchesConDetalle, promedioCompetencia, productosDi
 import { useEditGate, LockToggle } from '../hooks/useEditGate'
 import InsumoEditSheet from '../components/InsumoEditSheet'
 import RecetaEditSheet from '../components/RecetaEditSheet'
+import { editarInsumo } from '../utils/insumos'
 
-const todayISO = () => new Date().toISOString().slice(0, 10)
-
-export default function RecetaDetail({ receta, insumos, setInsumos, recetas = [], competidoras = [], onBack, onUpdate, onDelete }) {
+export default function RecetaDetail({ receta, insumos, setInsumos, recetas = [], compras = [], competidoras = [], onBack, onUpdate, onDelete }) {
   const [confirmDelete, setConfirmDelete] = useState(false)
   const [matchManualOpen, setMatchManualOpen] = useState(false)
   const [confirmConvertir, setConfirmConvertir] = useState(false)
@@ -33,11 +32,7 @@ export default function RecetaDetail({ receta, insumos, setInsumos, recetas = []
 
   const guardarInsumo = (data) => {
     if (!editingInsumo) return
-    setInsumos?.((prev) =>
-      prev.map((i) =>
-        i.id === editingInsumo.id ? { ...i, ...data, fechaActualizacion: todayISO(), updatedAt: Date.now() } : i,
-      ),
-    )
+    setInsumos?.((prev) => prev.map((i) => (i.id === editingInsumo.id ? editarInsumo(i, data, editingInsumo) : i)))
     setEditingInsumo(null)
   }
 
@@ -598,6 +593,7 @@ export default function RecetaDetail({ receta, insumos, setInsumos, recetas = []
       <InsumoEditSheet
         isOpen={!!editingInsumo}
         insumo={editingInsumo}
+        compras={compras}
         onClose={() => setEditingInsumo(null)}
         onSubmit={guardarInsumo}
       />

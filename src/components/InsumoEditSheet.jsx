@@ -1,7 +1,9 @@
 import { useEffect, useState } from 'react'
 import BottomSheet from './BottomSheet'
+import { fechaDelPrecio } from '../utils/insumos'
 
 const UNIDADES = ['kg', 'g', 'l', 'ml', 'u', 'cdas', 'cdtas', 'taza', 'atado']
+const formatDate = (iso) => iso.split('-').reverse().join('/')
 const EMPTY = { nombre: '', unidad: 'kg', precioPorUnidad: '', totalPagado: '', cantidadComprada: '', stock: '', esPapeleria: false }
 
 // Sheet para crear/editar un insumo. Reutilizable:
@@ -11,7 +13,8 @@ const EMPTY = { nombre: '', unidad: 'kg', precioPorUnidad: '', totalPagado: '', 
 //
 // El componente solo maneja el formulario. La persistencia (id, fecha, etc.) la
 // resuelve el padre en `onSubmit({ nombre, unidad, precioPorUnidad })`.
-export default function InsumoEditSheet({ isOpen, insumo, onClose, onSubmit }) {
+// `compras` se usa solo para mostrar de cuándo es el precio.
+export default function InsumoEditSheet({ isOpen, insumo, compras = [], onClose, onSubmit }) {
   const [form, setForm] = useState(EMPTY)
 
   // Al abrir (o cambiar el insumo a editar) cargamos sus datos en el form.
@@ -35,12 +38,12 @@ export default function InsumoEditSheet({ isOpen, insumo, onClose, onSubmit }) {
 
   // Precio por unidad: si cargás total + cantidad, se calcula solo; si no,
   // mantiene el precio anterior.
-  const computedPrecio = (() => {
-    const t = parseFloat(form.totalPagado)
-    const c = parseFloat(form.cantidadComprada)
-    if (t > 0 && c > 0) return t / c
-    return parseFloat(form.precioPorUnidad) || 0
-  })()
+  const total = parseFloat(form.totalPagado)
+  const cantidad = parseFloat(form.cantidadComprada)
+  const cargaPrecio = total > 0 && cantidad > 0
+  const computedPrecio = cargaPrecio ? total / cantidad : parseFloat(form.precioPorUnidad) || 0
+
+  const fechaPrecio = fechaDelPrecio(insumo, compras)
 
   const field = (k) => ({
     value: form[k],
@@ -54,6 +57,8 @@ export default function InsumoEditSheet({ isOpen, insumo, onClose, onSubmit }) {
     // Solo tocamos el stock si escribiste algo. Si lo dejás vacío se conserva el
     // stock actual (que se mueve solo con Compras/Ventas).
     if (form.stock !== '') data.stock = parseFloat(form.stock) || 0
+    // Cargaste un precio (aunque dé igual al que había): vale desde hoy.
+    if (cargaPrecio) data.fechaPrecio = new Date().toISOString().slice(0, 10)
     onSubmit(data)
   }
 
@@ -89,6 +94,14 @@ export default function InsumoEditSheet({ isOpen, insumo, onClose, onSubmit }) {
           <div className="input font-semibold text-brand-600 bg-gray-50">
             {computedPrecio > 0 ? computedPrecio.toLocaleString('es-AR', { maximumFractionDigits: 2 }) : '—'}
           </div>
+          {cargaPrecio ? (
+            <p className="text-[11px] text-gray-400 mt-1">Al guardar, el precio queda con fecha de hoy.</p>
+          ) : fechaPrecio ? (
+            <p className="text-[11px] text-gray-400 mt-1">
+              Precio del {formatDate(fechaPrecio)}
+              {insumo.fuentePrecio ? ` · ${insumo.fuentePrecio}` : ''}
+            </p>
+          ) : null}
         </div>
 
         <div>

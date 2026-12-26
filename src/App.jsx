@@ -112,6 +112,7 @@ export default function App() {
             insumos={insumos}
             setInsumos={setInsumos}
             recetas={recetas}
+            compras={compras}
             onActualizarPrecios={() => navigate('actualizar-precios')}
             onRevisarStock={() => navigate('revisar-stock')}
           />
@@ -123,7 +124,7 @@ export default function App() {
           <MarcarPapeleriaPage insumos={insumos} setInsumos={setInsumos} onBack={() => navigate('insumos')} />
         )}
         {page === 'actualizar-precios' && (
-          <ActualizarPreciosPage insumos={insumos} setInsumos={setInsumos} onBack={() => navigate('insumos')} />
+          <ActualizarPreciosPage insumos={insumos} setInsumos={setInsumos} compras={compras} onBack={() => navigate('insumos')} />
         )}
         {page === 'recetas' && (
           <RecetasPage
@@ -194,6 +195,7 @@ export default function App() {
             insumos={insumos}
             setInsumos={setInsumos}
             recetas={recetas}
+            compras={compras}
             competidoras={competidoras}
             onBack={() => navigate(detalleOrigen)}
             onUpdate={(updated) =>

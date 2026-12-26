@@ -2,6 +2,7 @@ import { useEffect, useMemo, useState } from 'react'
 import { formatARS } from '../utils/calc'
 import { scrapeGranate } from '../utils/scrapeGranate'
 import { round2 } from '../utils/stock'
+import { fechaDelPrecio } from '../utils/insumos'
 
 const todayISO = () => new Date().toISOString().slice(0, 10)
 const formatDate = (iso) => {
@@ -16,7 +17,7 @@ const nombreFuente = (f) => (f || '').replace('Distribuidora ', '').replace(' (m
 
 const CACHE_KEY = 'vitucakes_precios_sugeridos_cache'
 
-export default function ActualizarPreciosPage({ insumos, setInsumos, onBack }) {
+export default function ActualizarPreciosPage({ insumos, setInsumos, compras = [], onBack }) {
   const [data, setData] = useState(null) // El Granate
   const [dataDia, setDataDia] = useState(null) // Día (supermercado)
   const [loading, setLoading] = useState(true)
@@ -120,7 +121,7 @@ export default function ActualizarPreciosPage({ insumos, setInsumos, onBack }) {
           precioActual: ins.precioPorUnidad,
           precioSugerido: item.precio,
           unidadSugerida: item.unidad,
-          fechaActual: ins.fechaActualizacion,
+          fechaActual: fechaDelPrecio(ins, compras),
           producto: item.producto,
           sourceUrl: item.sourceUrl,
           fuente,
@@ -133,7 +134,7 @@ export default function ActualizarPreciosPage({ insumos, setInsumos, onBack }) {
     const suben = out.filter((s) => !s.baja).sort((a, b) => ratio(b) - ratio(a))
     const bajan = out.filter((s) => s.baja).sort((a, b) => ratio(a) - ratio(b))
     return [...suben, ...bajan]
-  }, [data, dataDia, insumos])
+  }, [data, dataDia, insumos, compras])
 
   // Default: nada seleccionado. El user tilda lo que quiere aplicar.
 
@@ -167,7 +168,7 @@ export default function ActualizarPreciosPage({ insumos, setInsumos, onBack }) {
       const { precio, fuente } = byInsumo.get(i.id)
       // Guardamos de dónde salió el precio (El Granate / Día) para mostrarlo en la lista.
       // Redondeo a 2 decimales (regla del user: todo con 2 decimales como máximo).
-      return { ...i, precioPorUnidad: round2(precio), fechaActualizacion: fecha, updatedAt: stamp, fuentePrecio: fuente }
+      return { ...i, precioPorUnidad: round2(precio), fechaActualizacion: fecha, fechaPrecio: fecha, updatedAt: stamp, fuentePrecio: fuente }
     }))
     setAppliedToast(`Se actualizaron ${cantidad} insumo${cantidad !== 1 ? 's' : ''}`)
     setSelected(new Set())
