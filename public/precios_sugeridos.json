@@ -1,5 +1,5 @@
 {
-  "generadoEn": "2026-12-22T08:40:53.518Z",
+  "generadoEn": "2026-12-29T09:19:40.611Z",
   "fuente": "Distribuidora El Granate",
   "items": [
     {
@@ -204,12 +204,12 @@
     },
     {
       "nombre": "Gelatina Sin Sabor",
-      "precio": 18,
+      "precio": 22,
       "unidad": "g",
       "producto": "Gelatina Sin Sabor por 1 Kg",
       "granateQty": 1000,
       "granateUnit": "g",
-      "granatePrecioTotal": 18000,
+      "granatePrecioTotal": 22000,
       "sourceUrl": "https://www.distribuidoraelgranate.com.ar/shop/1563-gelatina-sin-sabor-por-1-kg-4580"
     },
     {
@@ -474,12 +474,12 @@
     },
     {
       "nombre": "Rocklets",
-      "precio": 18,
+      "precio": 24,
       "unidad": "g",
       "producto": "Rocklets Arcor por 1 Kg",
       "granateQty": 1000,
       "granateUnit": "g",
-      "granatePrecioTotal": 18000,
+      "granatePrecioTotal": 24000,
       "sourceUrl": "https://www.distribuidoraelgranate.com.ar/shop/1528-rocklets-arcor-por-1-kg-4550"
     },
     {
@@ -564,12 +564,12 @@
     },
     {
       "nombre": "granas de color",
-      "precio": 5,
+      "precio": 6,
       "unidad": "g",
       "producto": "Granas Multicolor por 1 kilo",
       "granateQty": 1000,
       "granateUnit": "g",
-      "granatePrecioTotal": 5000,
+      "granatePrecioTotal": 6000,
       "sourceUrl": "https://www.distribuidoraelgranate.com.ar/shop/1628-granas-multicolor-por-1-kilo-4771"
     },
     {
@@ -604,12 +604,12 @@
     },
     {
       "nombre": "Rocklets Argentina",
-      "precio": 18,
+      "precio": 24,
       "unidad": "g",
       "producto": "Rocklets Arcor por 1 Kg",
       "granateQty": 1000,
       "granateUnit": "g",
-      "granatePrecioTotal": 18000,
+      "granatePrecioTotal": 24000,
       "sourceUrl": "https://www.distribuidoraelgranate.com.ar/shop/1528-rocklets-arcor-por-1-kg-4550"
     },
     {
