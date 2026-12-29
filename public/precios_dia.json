@@ -1,15 +1,15 @@
 {
-  "generadoEn": "2026-12-22T08:59:58.553Z",
+  "generadoEn": "2026-12-29T09:40:49.243Z",
   "fuente": "Día",
   "items": [
     {
       "nombre": "Aceite",
-      "precio": 2.7778,
+      "precio": 3.9667,
       "unidad": "ml",
-      "producto": "Aceite de Girasol Dia 900 Ml.",
-      "diaQty": 900,
+      "producto": "Aceite de Girasol Dia 1,5 Lt.",
+      "diaQty": 1500,
       "diaUnit": "ml",
-      "diaPrecioTotal": 2500,
+      "diaPrecioTotal": 5950,
       "match": "curado"
     },
     {
@@ -104,12 +104,12 @@
     },
     {
       "nombre": "Cebolla",
-      "precio": 1.39,
+      "precio": 2.19,
       "unidad": "g",
-      "producto": "Cebolla Elegida Premium x Kg.",
+      "producto": "Cebolla Comercial en bolsa malla x Kg.",
       "diaQty": 1000,
       "diaUnit": "g",
-      "diaPrecioTotal": 1390,
+      "diaPrecioTotal": 2190,
       "match": "curado"
     },
     {
@@ -134,12 +134,12 @@
     },
     {
       "nombre": "Chocolate",
-      "precio": 41,
+      "precio": 40,
       "unidad": "g",
-      "producto": "Chocolate para Taza Bonafide 100 Gr.",
-      "diaQty": 100,
+      "producto": "Chocolate Sapito 10 Gr.",
+      "diaQty": 10,
       "diaUnit": "g",
-      "diaPrecioTotal": 4100,
+      "diaPrecioTotal": 400,
       "match": "auto"
     },
     {
@@ -214,12 +214,12 @@
     },
     {
       "nombre": "frutos rojos congelados",
-      "precio": 17.7714,
+      "precio": 18.2,
       "unidad": "g",
       "producto": "Frutos Rojos Congelados Dia 350 Gr.",
       "diaQty": 350,
       "diaUnit": "g",
-      "diaPrecioTotal": 6220,
+      "diaPrecioTotal": 6370,
       "match": "curado"
     },
     {
@@ -234,12 +234,12 @@
     },
     {
       "nombre": "Gelatina Sin Sabor",
-      "precio": 48.2857,
+      "precio": 47,
       "unidad": "g",
-      "producto": "Gelatina Sin Sabor Exquisita 14 Gr.",
-      "diaQty": 14,
+      "producto": "Gelatina Reducida Sabor Frambuesa 20 Gr.",
+      "diaQty": 20,
       "diaUnit": "g",
-      "diaPrecioTotal": 676,
+      "diaPrecioTotal": 940,
       "match": "auto"
     },
     {
@@ -254,12 +254,12 @@
     },
     {
       "nombre": "Harina 000",
-      "precio": 0.77,
+      "precio": 0.795,
       "unidad": "g",
-      "producto": "Harina 000  Caserita 1 Kg.",
+      "producto": "Harina de Trigo 000 DIA 1 Kg.",
       "diaQty": 1000,
       "diaUnit": "g",
-      "diaPrecioTotal": 770,
+      "diaPrecioTotal": 795,
       "match": "curado"
     },
     {
@@ -274,12 +274,12 @@
     },
     {
       "nombre": "Harina leudante",
-      "precio": 0.895,
+      "precio": 1.44,
       "unidad": "g",
       "producto": "Harina Leudante DIA 1 Kg.",
       "diaQty": 1000,
       "diaUnit": "g",
-      "diaPrecioTotal": 895,
+      "diaPrecioTotal": 1440,
       "match": "curado"
     },
     {
@@ -296,7 +296,7 @@
       "nombre": "Jamón cocido",
       "precio": 29.95,
       "unidad": "g",
-      "producto": "Jamón Cocido Paladini Feteado Fino 200 Gr.",
+      "producto": "Jamón Cocido Fetas Finas Dia 200 Gr.",
       "diaQty": 200,
       "diaUnit": "g",
       "diaPrecioTotal": 5990,
@@ -314,12 +314,12 @@
     },
     {
       "nombre": "Lata de durazno",
-      "precio": 2073.5,
+      "precio": 2392.5,
       "unidad": "u",
       "producto": "Durazno en Mitades DIA 820 Gr.",
       "diaQty": 1,
       "diaUnit": "u",
-      "diaPrecioTotal": 2073.5,
+      "diaPrecioTotal": 2392.5,
       "match": "curado"
     },
     {
@@ -334,52 +334,52 @@
     },
     {
       "nombre": "LECHE CONDENSADA",
-      "precio": 7.1772,
+      "precio": 7.1835,
       "unidad": "g",
       "producto": "Leche Condensada Descremada Nestle x 395 Gr.",
       "diaQty": 395,
       "diaUnit": "g",
-      "diaPrecioTotal": 2835,
+      "diaPrecioTotal": 2837.5,
       "match": "auto"
     },
     {
       "nombre": "Lechuga",
-      "precio": 4.69,
+      "precio": 4.99,
       "unidad": "g",
       "producto": "Lechuga x Kg.",
       "diaQty": 1000,
       "diaUnit": "g",
-      "diaPrecioTotal": 4690,
+      "diaPrecioTotal": 4990,
       "match": "auto"
     },
     {
       "nombre": "Levadura",
-      "precio": 9.4,
+      "precio": 9.99,
       "unidad": "g",
-      "producto": "Levadura Calsa 50 Gr.",
-      "diaQty": 50,
+      "producto": "Levadura Familiar Calsa 100 Gr.",
+      "diaQty": 100,
       "diaUnit": "g",
-      "diaPrecioTotal": 470,
+      "diaPrecioTotal": 999,
       "match": "auto"
     },
     {
       "nombre": "Maicena",
-      "precio": 7.958,
+      "precio": 7.14,
       "unidad": "g",
       "producto": "Almidón De Maíz Maizena Clásica Sin Tacc 500 Gr.",
       "diaQty": 500,
       "diaUnit": "g",
-      "diaPrecioTotal": 3979,
+      "diaPrecioTotal": 3570,
       "match": "curado"
     },
     {
       "nombre": "Manteca",
-      "precio": 10.5,
+      "precio": 16.5,
       "unidad": "g",
-      "producto": "Manteca DIA Calidad Extra 200 Gr.",
+      "producto": "Manteca Tonadita Extra calidad 200 Gr.",
       "diaQty": 200,
       "diaUnit": "g",
-      "diaPrecioTotal": 2100,
+      "diaPrecioTotal": 3300,
       "match": "curado"
     },
     {
@@ -404,12 +404,12 @@
     },
     {
       "nombre": "Mayonesa",
-      "precio": 3.18,
+      "precio": 3.02,
       "unidad": "g",
       "producto": "Mayonesa Pouch Danica 500 Gr.",
       "diaQty": 500,
       "diaUnit": "g",
-      "diaPrecioTotal": 1590,
+      "diaPrecioTotal": 1510,
       "match": "curado"
     },
     {
@@ -484,12 +484,12 @@
     },
     {
       "nombre": "Oreos",
-      "precio": 12.9802,
+      "precio": 14.5339,
       "unidad": "g",
-      "producto": "Galletitas Oreo Rellenas con Crema Sabor Original 354 Gr.",
-      "diaQty": 354,
+      "producto": "Galletitas Oreo Rellenas con Crema Sabor Original Menos sodio 118 Gr.",
+      "diaQty": 118,
       "diaUnit": "g",
-      "diaPrecioTotal": 4595,
+      "diaPrecioTotal": 1715,
       "match": "curado"
     },
     {
@@ -514,32 +514,32 @@
     },
     {
       "nombre": "Premezcla",
-      "precio": 4.4889,
+      "precio": 4.7778,
       "unidad": "g",
       "producto": "Premezcla Para Bizcochuelo Limon Cuquets 450 Gr.",
       "diaQty": 450,
       "diaUnit": "g",
-      "diaPrecioTotal": 2020,
+      "diaPrecioTotal": 2150,
       "match": "curado"
     },
     {
       "nombre": "Queso Crema",
-      "precio": 10.8125,
+      "precio": 9.8621,
       "unidad": "g",
-      "producto": "Queso Crema Clásico Dia 480 Gr.",
-      "diaQty": 480,
+      "producto": "Queso de Crema Clásico La Paulina 290 Gr.",
+      "diaQty": 290,
       "diaUnit": "g",
-      "diaPrecioTotal": 5190,
+      "diaPrecioTotal": 2860,
       "match": "curado"
     },
     {
       "nombre": "Queso semiduro",
-      "precio": 11,
+      "precio": 9.98,
       "unidad": "g",
-      "producto": "Queso Cremoso Clásico Dia 290 Gr.",
-      "diaQty": 290,
+      "producto": "Queso Procesado Cremoso El Prado 500 Gr.",
+      "diaQty": 500,
       "diaUnit": "g",
-      "diaPrecioTotal": 3190,
+      "diaPrecioTotal": 4990,
       "match": "curado"
     },
     {
@@ -554,12 +554,12 @@
     },
     {
       "nombre": "Salsa de tomate",
-      "precio": 3.7235,
+      "precio": 4.1029,
       "unidad": "g",
       "producto": "Salsa de Tomate CICA Pomarola 340 Gr.",
       "diaQty": 340,
       "diaUnit": "g",
-      "diaPrecioTotal": 1266,
+      "diaPrecioTotal": 1395,
       "match": "curado"
     },
     {
@@ -584,12 +584,12 @@
     },
     {
       "nombre": "Tomate cherry",
-      "precio": 6.59,
+      "precio": 7.49,
       "unidad": "g",
       "producto": "Tomate Cherry x Kg.",
       "diaQty": 1000,
       "diaUnit": "g",
-      "diaPrecioTotal": 6590,
+      "diaPrecioTotal": 7490,
       "match": "curado"
     },
     {
@@ -624,22 +624,22 @@
     },
     {
       "nombre": "Leche condensada",
-      "precio": 7.1772,
+      "precio": 7.1835,
       "unidad": "g",
       "producto": "Leche Condensada Descremada Nestle x 395 Gr.",
       "diaQty": 395,
       "diaUnit": "g",
-      "diaPrecioTotal": 2835,
+      "diaPrecioTotal": 2837.5,
       "match": "curado"
     },
     {
       "nombre": "Limas",
-      "precio": 6.29,
+      "precio": 5.99,
       "unidad": "g",
       "producto": "Lima x 1 Kg.",
       "diaQty": 1000,
       "diaUnit": "g",
-      "diaPrecioTotal": 6290,
+      "diaPrecioTotal": 5990,
       "match": "curado"
     },
     {
@@ -654,12 +654,12 @@
     },
     {
       "nombre": "Queso Mascarpone",
-      "precio": 15.96,
+      "precio": 20.76,
       "unidad": "g",
       "producto": "Queso Mascarpone Festa 250 Gr.",
       "diaQty": 250,
       "diaUnit": "g",
-      "diaPrecioTotal": 3990,
+      "diaPrecioTotal": 5190,
       "match": "curado"
     },
     {
