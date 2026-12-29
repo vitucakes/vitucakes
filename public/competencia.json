@@ -1,5 +1,5 @@
 {
-  "generadoEn": "2026-12-22T09:15:43.777Z",
+  "generadoEn": "2026-12-29T09:46:56.780Z",
   "competidoras": [
     {
       "id": "candelitte",
@@ -143,7 +143,7 @@
           "error": "sin precio"
         }
       ],
-      "updatedAt": "2026-12-22T09:15:45.406Z"
+      "updatedAt": "2026-12-29T09:46:58.143Z"
     },
     {
       "id": "memo-la-pasteleria",
@@ -278,7 +278,7 @@
         }
       ],
       "errores": [],
-      "updatedAt": "2026-12-22T09:15:47.619Z"
+      "updatedAt": "2026-12-29T09:47:00.297Z"
     },
     {
       "id": "silnari",
@@ -590,7 +590,7 @@
           "error": "sin precio"
         }
       ],
-      "updatedAt": "2026-12-22T09:15:53.201Z"
+      "updatedAt": "2026-12-29T09:47:07.156Z"
     },
     {
       "id": "delicias-del-corazon",
@@ -1789,7 +1789,7 @@
         }
       ],
       "errores": [],
-      "updatedAt": "2026-12-22T09:16:15.447Z"
+      "updatedAt": "2026-12-29T09:47:29.273Z"
     },
     {
       "id": "natis-pasteleria",
@@ -2309,7 +2309,7 @@
         }
       ],
       "errores": [],
-      "updatedAt": "2026-12-22T09:16:17.613Z"
+      "updatedAt": "2026-12-29T09:47:32.064Z"
     }
   ]
 }
